@@ -341,6 +341,26 @@ This initializes a new synthetic dataset.
 
 These results apply only to the tested local demonstration. They do not represent production performance, load testing or an automated test suite.
 
+
+### Visual Evidence
+
+The following screenshots were captured during actual local testing on December 29, 2026.
+
+#### Initial Operational State
+
+![Initial database state](api-before-approval.png)
+
+#### State After Direct API Processing
+
+![Work request successfully closed](api-after-closure.png)
+
+#### Successful n8n Integration
+
+![Successful n8n execution](n8n-successful-execution.webp)
+
+These screenshots demonstrate actual execution using synthetic data in a local environment.
+
+
 ## 11. Business Value
 
 The demonstration illustrates how event-driven automation can support:
