@@ -1,136 +1,292 @@
 
-# Business Transformation Case Study
+<h1 align="center">Business Transformation Case Study</h1>
 
-### From Spreadsheet-Based Operations to an Integrated Digital Ecosystem
+<h3 align="center">
+From Spreadsheet-Based Operations to an Integrated Digital Ecosystem
+</h3>
 
-**Business Analysis | IT Consulting | Project Management | Process Automation | Business Intelligence**
+<p align="center">
+Business Analysis • IT Consulting • Project Management • Process Automation • Business Intelligence
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Flask-333333?style=flat-square&logo=flask">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite">
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+</p>
 
 ---
 
 ## Executive Summary
 
-This portfolio project explores the digital transformation of a fictional technical services company transitioning from spreadsheet-based operations to a centralized, automated and data-driven management environment.
+This professional portfolio case study explores the digital transformation of a fictional technical services organization transitioning from spreadsheet-based operations to a centralized, automated and data-driven management environment.
 
-The case study is informed by my professional experience as an independent IT consultant and focuses on the intersection of business requirements, process optimization, systems integration and operational performance.
+Informed by my 18 months of independent IT consulting experience, this project demonstrates the relationship between business requirements, process optimization, technology implementation and operational performance.
 
-All demonstrations are independently developed using fictional business scenarios and synthetic data.
+It combines business analysis deliverables, technical architecture, a working automation proof of concept, an interactive business intelligence dashboard and a proposed project delivery strategy.
 
-## Business Context
+All scenarios and datasets are fictional. No confidential client information or proprietary implementations are reproduced.
 
-The fictional organization faces several operational challenges:
+## Project at a Glance
 
-- Fragmented information across spreadsheets
-- Manual task assignment and progress tracking
-- Limited visibility into operational performance
+| Dimension | Portfolio Deliverable |
+| :--- | :--- |
+| Business Analysis | Business requirements, stakeholder analysis and user stories |
+| Process Modeling | AS-IS and TO-BE process models |
+| Architecture | System integration design and conceptual data model |
+| Automation | Working Flask, SQLite and n8n proof of concept |
+| Business Intelligence | Interactive dashboard with six dynamic KPIs |
+| Project Management | Delivery roadmap, product backlog, RACI and risk register |
+
+### Demonstration Highlights
+
+- 6 complementary project domains
+- 8 successful recorded manual integration checks
+- 360 synthetic operational records
+- 6 dynamically calculated business KPIs
+- 3 connected n8n workflow nodes
+- Persistent duplicate event detection
+
+These figures describe the portfolio demonstration, not actual client performance.
+
+## Business Challenge
+
+The fictional organization faces common operational challenges:
+
+- Fragmented spreadsheet-based information
+- Manual work assignment and progress tracking
 - Repetitive administrative tasks
-- Inconsistent reporting processes
-- Limited traceability and quality monitoring
+- Limited operational visibility
+- Inconsistent quality monitoring
+- Time-consuming management reporting
 
-## Project Objectives
-
-- Centralize operational information
-- Standardize business processes
-- Automate repetitive workflows
-- Improve operational visibility and traceability
-- Establish reliable performance indicators
-- Support data-driven decision-making
-- Design a maintainable and scalable solution
+The proposed transformation addresses these challenges through centralized information, standardized processes, event-driven automation and operational analytics.
 
 ## Transformation Approach
 
 ```mermaid
 flowchart TD
-    A[Business Requirements] --> B[AS-IS Process Analysis]
-    B --> C[TO-BE Process Design]
-    C --> D[Solution Architecture]
-    D --> E[Platform Configuration]
-    E --> F[Workflow Automation]
-    F --> G[Dashboards and KPIs]
-    G --> H[Testing and Deployment]
-    H --> I[Continuous Improvement]
-    I --> J[Documentation and Knowledge Transfer]
+    A[Business Requirements] --> B[Process Analysis]
+    B --> C[Solution Architecture]
+    C --> D[Technical Implementation]
+    D --> E[Workflow Automation]
+    D --> F[Business Intelligence]
+    E --> G[Testing and Validation]
+    F --> G
+    G --> H[Proposed Deployment and Handover]
 ```
 
-## Proposed Solution Architecture
+## Repository Navigation
+
+| Section | Deliverable |
+| :--- | :--- |
+| 01 — Business Analysis | [Business Requirements Document](01-business-analysis/business-requirements.md) |
+| 02 — Process Modeling | [AS-IS and TO-BE Process Analysis](02-process-modeling/process-analysis.md) |
+| 03 — System Architecture | [Architecture and Integration Design](03-system-architecture/system-architecture.md) |
+| 04 — Workflow Automation | [Technical Implementation and Test Results](04-workflow-automation/README.md) |
+| 05 — Business Intelligence | [Interactive Dashboard and KPI Methodology](05-business-intelligence/README.md) |
+| 06 — Project Management | [Project Delivery and Product Management Plan](06-project-management/project-delivery-plan.md) |
+
+---
+
+## Technical Demonstration 1 — Workflow Automation
+
+### Automated Work Request Closure
+
+An event-driven automation proof of concept integrating a custom Flask REST API, a persistent SQLite database and n8n running in Docker.
+
+The demonstration automatically closes an approved work request while validating its current status and preventing duplicate event processing.
 
 ```mermaid
 flowchart LR
-    U[Business Users] <--> C[ClickUp]
-    C <-->|REST API and Webhooks| N[n8n]
-    N <--> L[Business Logic]
-    N --> D[Reporting and Analytics]
-    D --> M[Management Dashboards]
+    A[Webhook Event] --> B[n8n]
+    B --> C[Flask REST API]
+    C <--> D[(SQLite)]
+    C --> E[Processing Result]
+    E --> B
 ```
 
-## Project Scope
+### Successful Execution
 
-| Area | Planned Deliverables |
+![Successful n8n execution](04-workflow-automation/n8n-successful-execution.webp)
+
+### Demonstrated Capabilities
+
+- REST API development
+- Webhook-based integration
+- Transactional database updates
+- Business rule validation
+- Persistent idempotency
+- Docker-based self-hosting
+- End-to-end integration testing
+
+### Recorded Test Results
+
+| Verification | Result |
 | :--- | :--- |
-| Business Analysis | Requirements, stakeholder analysis and functional specifications |
-| Process Modeling | AS-IS and TO-BE process documentation |
-| System Architecture | Integration architecture and data flows |
-| Workflow Automation | Independent n8n workflows and API demonstrations |
-| Business Intelligence | Synthetic datasets, dashboards and KPI definitions |
-| Project Management | Roadmap, risk analysis and deployment strategy |
-| Knowledge Transfer | Technical and functional documentation |
+| API availability | PASS |
+| Database retrieval | PASS |
+| Direct API event processing | PASS |
+| Status transition | PASS |
+| Direct API duplicate detection | PASS |
+| Docker-to-host connectivity | PASS |
+| End-to-end n8n processing | PASS |
+| End-to-end duplicate detection | PASS |
+
+All eight recorded manual checks passed in the local test environment.
+
+[View implementation, installation instructions and test evidence](04-workflow-automation/README.md)
+
+---
+
+## Technical Demonstration 2 — Business Intelligence
+
+### Operational Performance Dashboard
+
+An interactive dashboard designed to support operational monitoring and data-driven decision-making.
+
+![Operational Performance Dashboard](05-business-intelligence/dashboard-screenshot.webp)
+
+### Interactive Capabilities
+
+- Six dynamic business KPIs
+- Combined filters by month, technician, service type and status
+- Monthly operational volume analysis
+- Work request status distribution
+- Active workload analysis
+- Paginated work request register
+- Filtered CSV export
+
+### Synthetic Dataset Results
+
+| KPI | Result |
+| :--- | ---: |
+| Total work requests | 360 |
+| Closed work requests | 316 |
+| Active backlog | 44 |
+| On-time completion | 66.5% |
+| First-pass quality | 81.2% |
+| Average cycle time | 57.4 hours |
+
+These metrics are calculated from synthetic records and do not represent client performance.
+
+The dashboard runs directly in a modern web browser without external dependencies.
+
+[View dashboard documentation](05-business-intelligence/README.md)
+
+[Download dashboard source](05-business-intelligence/index.html)
+
+---
+
+## Project Management & Product Ownership
+
+The proposed project delivery strategy covers the complete organizational transformation lifecycle.
+
+- Product vision and value proposition
+- MoSCoW backlog prioritization
+- Illustrative 12-week delivery roadmap
+- Stakeholder management and RACI matrix
+- Risk identification and mitigation
+- Change request management
+- Quality assurance and acceptance criteria
+- Deployment and user adoption strategy
+- Maintenance and knowledge transfer
+
+[View the project delivery plan](06-project-management/project-delivery-plan.md)
 
 ## Technology Stack
 
-| Category | Technologies |
+| Category | Technologies and Methods |
 | :--- | :--- |
-| Operational Management | ClickUp |
-| Workflow Automation | n8n |
-| Systems Integration | REST APIs, Webhooks, JSON |
-| Programming | Python, JavaScript, SQL |
-| Data & Analytics | Excel, Tableau |
-| Infrastructure | Docker, Linux |
-| Documentation | Markdown, Mermaid, UML |
+| Business Analysis | Requirements analysis, user stories, MoSCoW |
+| Process Modeling | AS-IS, TO-BE, Mermaid, UML |
+| Project Management | Agile principles, roadmap, RACI |
+| Backend Development | Python, Flask |
+| Database | SQLite, SQL |
+| Automation | n8n, REST APIs, Webhooks |
+| Infrastructure | Docker |
+| Business Intelligence | HTML, CSS, JavaScript, KPI analysis |
+| Documentation | Markdown |
 | Version Control | Git, GitHub |
 
-## Success Criteria
+## Implementation Status
 
-The proposed solution will be evaluated against the following indicators:
+| Deliverable | Status |
+| :--- | :--- |
+| Business requirements | Documented |
+| Business process models | Documented |
+| System architecture | Proposed and documented |
+| Flask REST API | Implemented and manually tested |
+| SQLite persistence | Implemented |
+| n8n workflow | Implemented and manually tested |
+| Duplicate event detection | Manually validated |
+| Interactive BI dashboard | Implemented |
+| Project delivery plan | Proposed and documented |
+| Enterprise production deployment | Not performed |
 
-- Reduction in manual processing steps
-- Workflow execution reliability
-- Data consistency
-- Reporting accuracy
-- Operational traceability
-- Maintainability of the solution
-- User adoption and usability
+## Limitations & Future Improvements
 
-These are evaluation criteria, not claims of measured client results.
+This repository demonstrates selected capabilities of a proposed enterprise solution through independent proofs of concept.
 
-## Project Roadmap
+Potential future improvements include:
 
-- [ ] Business requirements analysis
-- [ ] AS-IS and TO-BE process modeling
-- [ ] System architecture documentation
-- [ ] Workflow automation demonstrations
-- [ ] Synthetic data generation
-- [ ] KPI and dashboard demonstrations
-- [ ] Project management documentation
-- [ ] Testing and validation
-- [ ] Final portfolio review
+- Automated integration tests and continuous integration
+- Docker Compose deployment
+- Webhook authentication and API authorization
+- Structured monitoring and retry mechanisms
+- Live API-to-dashboard integration
+- Reproducible synthetic data generation script
+- AI-assisted operational reporting
+- Additional platform integration demonstrations
+
+The current BI dashboard uses an embedded synthetic dataset and is not connected to the Flask API.
+
+The automation demonstration does not connect to a production ClickUp workspace.
+
+## Development Approach
+
+This portfolio was developed through an AI-assisted workflow, combining iterative design, implementation, local execution, manual validation and technical documentation.
+
+The business scenario reflects general concepts drawn from my professional consulting experience, while the technical demonstrations are independent portfolio implementations.
 
 ## Confidentiality & Intellectual Property
 
 This repository is an independent professional portfolio project.
 
-It does not contain client data, proprietary source code, internal business rules, production credentials or confidential documentation.
+It does not contain:
 
-All business scenarios, datasets and technical demonstrations are fictional or independently recreated.
+- Confidential client information
+- Proprietary client source code
+- Production credentials
+- Internal business rules
+- Actual client operational datasets
 
-## Author
+All business scenarios, technical demonstrations and datasets are fictional or independently recreated.
+
+No production deployment, organizational acceptance or measured client productivity gains are claimed.
+
+## About the Author
 
 **Mehdi Bouzouita**
 
-IT Consulting | Business Analysis | Product & Project Management | Intelligent Automation
+Computer Science and Software Engineering background at UQAM, combined with 18 months of independent IT consulting experience.
+
+Professional interests:
+
+- IT Project Management & Product Ownership
+- IT Consulting & Business Analysis
+- Data & Business Intelligence
+- AI & Process Automation
 
 Montréal, QC, Canada
 
-[GitHub Profile](https://github.com/mehdi-bouzouita)
+[Professional GitHub Profile](https://github.com/mehdi-bouzouita)
 
 ---
 
-*Understanding business. Designing solutions. Delivering value.*
+<p align="center">
+<i>Understanding business. Designing solutions. Delivering value.</i>
+</p>
