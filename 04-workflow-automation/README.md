@@ -134,7 +134,18 @@ A duplicate event returns a successful HTTP response identifying it as a duplica
 - PowerShell
 - Git, if cloning the repository
 
-The demonstration was manually tested on Windows using Docker Desktop.
+The demonstration was manually tested on Windows using Docker Desktop :
+
+### Tested Environment
+
+| Component | Version |
+| :--- | :--- |
+| Python | 3.13.5 |
+| Flask | 3.1.3 |
+| n8n | 3.7.6 |
+| Docker | 28.5.1 |
+| Operating System | Windows |
+
 
 ### 8.1 Start the Flask API
 
@@ -145,7 +156,7 @@ cd 04-workflow-automation/mock-api
 
 py -m venv .venv
 
-.\.venv\Scripts\python.exe -m pip install Flask
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 
 .\.venv\Scripts\python.exe app.py
 ```
